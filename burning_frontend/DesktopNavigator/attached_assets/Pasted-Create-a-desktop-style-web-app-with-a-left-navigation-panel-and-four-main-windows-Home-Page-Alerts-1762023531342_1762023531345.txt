@@ -1,0 +1,89 @@
+Create a desktop-style web app with a left navigation panel and four main windows: Home Page, Alerts, History, and Contact Us.
+
+Theme: Minimalist and futuristic.
+Colors:
+Background → Black (#000000)
+Text & Accents → Orange (#FF5F1F)
+Use no other colors.
+
+Use a clean, modern font such as Poppins, Orbitron, or Montserrat.
+All pages must have a black background with only orange text/icons.
+Add smooth fade or slide transitions when switching panels.
+
+LEFT NAVIGATION PANEL
+
+A vertical panel on the left side of the app with buttons for:
+Home Page
+Alerts
+History
+Contact Us
+
+Clicking a panel opens its respective content area on the right.
+The active panel should be highlighted in orange.
+
+HOME PAGE
+
+Centered bold heading: INFERNO (orange #FF5F1F).
+Below it, in smaller font size, write the full form:
+Integrated Network for Fire Emission and Radiative Investigation Operation.
+
+Below that, show a map of India (static image or SVG) with red dots on Punjab, Haryana, and Uttar Pradesh indicating fire hotspots.
+
+ALERTS PANEL
+
+Display several alert boxes arranged by time (latest first).
+Each box should include place name, coordinates, and time.
+Example alerts (arranged latest to earliest):
+
+Bathinda — (30.2110° N, 74.9455° E) — 11:50 AM
+
+Sangrur — (30.2458° N, 75.8420° E) — 11:20 AM
+
+Fatehabad — (29.5110° N, 75.4555° E) — 10:45 AM
+
+Boxes should have orange borders, black background, and orange text.
+
+When the Bathinda box is clicked, open a new window showing five sections:
+
+Thermal Sensor Infrared and Fusion
+
+RGB Camera Fusion
+
+Infrared Sensor Fusion
+
+Emission Sensor Fusion
+
+False Alarm Filtering Section — showing dummy source and location
+
+Add placeholder sensor images or icons for the first four sections.
+
+HISTORY PANEL
+
+A search bar should be at the top-left corner.
+Display three boxes labeled:
+Bathinda
+Sangrur
+Fatehabad
+
+Only Bathinda is clickable.
+When Bathinda is clicked, open a small window showing:
+“No records now.”
+
+CONTACT US
+
+Display the following contact information in orange text, center-aligned:
+Phone: +91 9876543210
+Phone: +91 9123456780
+Email: inferno.support@gmail.com
+
+Email: info@inferno.in
+
+STYLE GUIDE
+
+Font: Poppins, Orbitron, or Montserrat
+Primary Color: #FF5F1F
+Background: #000000
+Layout: Clean, dark-themed, and modern
+Transitions: Smooth fade or slide between panels
+
+Goal: Build a modern, black-and-orange interface for “INFERNO” (Integrated Network for Fire Emission and Radiative Investigation Operation) with left-side navigation, responsive panel switching, and a functional, minimal UI
